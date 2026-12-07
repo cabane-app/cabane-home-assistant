@@ -3,7 +3,7 @@
   "kind": "cabane-native-ha-panel",
   "element": "cabane-panel",
   "entrypoint": "cabane-panel.js",
-  "source_commit": "2b20a5996d0d09047c5c5ab3a83f8ee98464aa72",
+  "source_commit": "47a8dff0490e05b6805906d018472e3db1b1b47c",
   "workspace_contract": {
     "revision": 49,
     "fingerprint": "66d6dbcea54c27e7f4c69e719778af6ff5a65d76230410450bff11e019f6ea46"
@@ -64,7 +64,7 @@
     "cabane-fonts.css": "4da53835a22e87d4afb23df400215277b4791c1301614f897e030b7cf74022d2",
     "cabane-icon.png": "7b99e53cf6aa96a44377563d5ff2db7548bd15ae79b8237c3c0ed05169d9f92b",
     "cabane-panel.css": "053160658392ca63cc0c661e3e39f7dc49af1c8e8e1ecc18d458cf7e0a74705e",
-    "cabane-panel.js": "c5fd9d299ea8590b4e19b830a69d8703100503b1882e258b9f808a15708c6621",
+    "cabane-panel.js": "b862f826e9d295b0b033d2dfce68cdb0e620d16a1607cd21705f3cd38561a7ea",
     "LICENSE": "ffcca38841adb694b6f380647e15f17c446a4d1656fed51a1e2041d064c94cc8",
     "onboarding/build.png": "0922e02c25ce3ba7b0839c0b8a22cac674ff3616ed02771e5136545e43d20c41",
     "onboarding/connect.png": "3d58958b582fb88efda8b64ca6c3aaa9b36a5dde530dc209dfda38acc514df3a",

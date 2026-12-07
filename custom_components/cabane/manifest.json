@@ -1,7 +1,7 @@
 {
   "domain": "cabane",
   "name": "Cabane",
-  "version": "0.3.35",
+  "version": "0.3.36",
   "integration_type": "service",
   "dependencies": [
     "frontend",
